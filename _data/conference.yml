@@ -1,3 +1,63 @@
+- title: Model information sufficiency for derivation of weather-adaptive mixed-mode ventilation rules
+  number: 43
+  image: CONF43.pdf
+  description: 2026
+  authors: J Cho, S Cheng, A Chong, Y Heo
+  link:
+    url: /images/pubpic/CONF43.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
+- title: Energy benchmarking of public libraries with credible intervals using Gaussian process quantile regression
+  number: 42
+  image: CONF42.pdf
+  description: 2026
+  authors: H Joo, H Kim, Y Heo
+  link:
+    url: /images/pubpic/CONF42.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
+- title: SHAP-informed construction of closed-form additive models for energy benchmarking
+  number: 41
+  image: CONF41.pdf
+  description: 2026
+  authors: H Kim, H Joo, D Kim, Y Heo
+  link:
+    url: /images/pubpic/CONF41.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
+- title: Advancing wind speed prediction with hybrid urban canopy model based on the random forest and SHAP interpretability
+  number: 40
+  image: CONF40.pdf
+  description: 2026
+  authors: GR Setyantho, JH Rhee, SHL Yim, Y Heo
+  link:
+    url: /images/pubpic/CONF40.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
+- title: Effects of built-form composition and greenspace on street-level urban heat island intensity at comparable urban volume density
+  number: 39
+  image: CONF39.pdf
+  description: 2026
+  authors: T Hong, JH Rhee, SHL Yim, Y Heo
+  link:
+    url: /images/pubpic/CONF39.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
+- title: Evaluating dynamic rule-based control components in a hybrid battery-hydrogen storage system
+  number: 38
+  image: CONF38.pdf
+  description: 2026
+  authors: G Jang, T Hong, J Go, Y Heo
+  link:
+    url: /images/pubpic/CONF38.pdf
+    display: IBPSA-Asia Conference
+  highlight: 0
+
 - title: Reducing the gap between predicted and measured urban microclimate through handling parameter uncertainty and model form uncertainty
   number: 37
   image: CONF37.pdf
